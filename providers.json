@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T11:39:49+00:00",
+  "generated_at": "2026-12-25T11:42:43+00:00",
   "counts": {
     "working": 6,
     "failing": 2,
-    "unverified": 271
+    "unverified": 272
   },
   "providers": [
     {
@@ -6242,7 +6242,7 @@
       "keyless": true,
       "auth_type": "keyless",
       "standing": "working",
-      "free_notes": "free_type: perpetual | Free models (ids ending in :free, plus the kilo-auto/free router) at no cost, subject to rate limits; callable without an account | rate_limits: No numeric limit published. Free models share a request allowance, per account when signed in and per IP address when anonymous. Paid models have a per-account gateway limit, also without a figure; upstream providers may rate-limit further | expires: None | category: ongoing | free_tier: truly_free | rate_limit: 200 requests/hour per IP on free models (anonymous use allowed) | daily_limit: Default free models only | signup: no |",
+      "free_notes": "free_type: perpetual | Free models (ids ending in :free) at no cost, subject to rate limits, callable without an account; the kilo-auto/free router needs no credits | rate_limits: No numeric limit published. Free models share a request allowance, per account when signed in and per IP address when anonymous. Paid models have a per-account gateway limit, also without a figure; upstream providers may rate-limit further | expires: None | anonymous access documented in source | category: ongoing | free_tier: truly_free | rate_limit: 200 requests/hour per IP on free models (anonymous use allowed) | ",
       "signup_url": "https://free-llm.com/provider/kilo-gateway",
       "docs_url": "https://kilo.ai/docs/gateway/models-and-providers",
       "region": null,
@@ -6254,7 +6254,7 @@
         "freeinference"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-23T15:27:20+00:00",
+      "updated_at": "2026-12-25T11:38:03+00:00",
       "health": {
         "success_count": 7,
         "failure_count": 1,
@@ -15069,14 +15069,14 @@
         "freellm"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-24T16:42:25+00:00",
+      "updated_at": "2026-12-25T11:42:27+00:00",
       "health": {
         "success_count": 4,
-        "failure_count": 29,
-        "last_checked_at": "2026-12-24T16:42:25+00:00",
+        "failure_count": 32,
+        "last_checked_at": "2026-12-25T11:42:27+00:00",
         "last_ok_at": "2026-12-23T14:13:56+00:00",
         "checks_14d_ok": 4,
-        "checks_14d_fail": 29
+        "checks_14d_fail": 32
       },
       "models": [
         {
@@ -15160,14 +15160,14 @@
         "awesome"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-24T16:42:27+00:00",
+      "updated_at": "2026-12-25T11:42:28+00:00",
       "health": {
         "success_count": 1,
-        "failure_count": 150,
-        "last_checked_at": "2026-12-24T16:42:27+00:00",
+        "failure_count": 165,
+        "last_checked_at": "2026-12-25T11:42:28+00:00",
         "last_ok_at": "2026-12-23T13:37:34+00:00",
         "checks_14d_ok": 1,
-        "checks_14d_fail": 150
+        "checks_14d_fail": 165
       },
       "models": [
         {
@@ -16970,7 +16970,7 @@
       "keyless": false,
       "auth_type": "bearer",
       "standing": "unverified",
-      "free_notes": "free_type: renewing-quota | Free (F0) tier: 500 pages free every month, across all models (Read OCR, Layout, prebuilt invoice/receipt/ID models, custom models) | free_limits: requests_per_second=1, scope=Free (F0), analyze transactions; get operations are also limited to 1 per second on F0 | rate_limits: F0: 1 analyze transaction per second (not adjustable); only the first two pages of each request are analyzed on the free tier | expires: None | card required | phone required | category: ongoing",
+      "free_notes": "free_type: renewing-quota | Free (F0) tier: 500 pages free every month, across all models (Read OCR, Layout, prebuilt invoice/receipt/ID models, custom models) | free_limits: requests_per_second=1, scope=Free (F0), analyze transactions; get operations are also limited to 1 per second on F0 | rate_limits: F0: 1 analyze transaction per second (not adjustable); documents up to 4 MB; only the first two pages of each request are analyzed on the free tier | expires: None | card required | phone required | category: ongoing",
       "signup_url": null,
       "docs_url": "https://azure.microsoft.com/en-us/pricing/details/ai-document-intelligence/",
       "region": null,
@@ -16980,7 +16980,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-23T13:33:59+00:00",
+      "updated_at": "2026-12-25T11:38:03+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -17167,7 +17167,7 @@
       "keyless": false,
       "auth_type": "bearer",
       "standing": "unverified",
-      "free_notes": "free_type: trial-credit | Trial plan: one-time €5 in free starting credits for the serverless open-model API, with standard rate limits shared per account | rate_limits: Standard rate limits on the Trial plan: 75 requests per minute, shared per account | expires: None | category: trial",
+      "free_notes": "free_type: trial-credit | Trial plan: one-time €5 in free starting credits for the serverless open-model API, with standard rate limits shared per account | rate_limits: Standard rate limits on the Trial plan: 75 requests per minute, shared per account | expires: None | card required | category: trial",
       "signup_url": null,
       "docs_url": "https://berget.ai/en/pricing",
       "region": null,
@@ -17177,7 +17177,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-23T13:33:59+00:00",
+      "updated_at": "2026-12-25T11:38:03+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -17879,7 +17879,7 @@
       "keyless": false,
       "auth_type": "bearer",
       "standing": "unverified",
-      "free_notes": "free_type: trial-credit | $25 in free credits on the On-demand plan ($50 with a work email); the docs do not say which component APIs (Parse, Rerank, Generate, LMUnit) the credits cover | rate_limits: Not published by the provider (Rerank requests capped at 400,000 tokens each) | expires: None | category: trial",
+      "free_notes": "free_type: trial-credit | $25 in free credits on the On-demand plan ($50 with a work email) to build and query agents, which answer with generated text; the docs do not say whether the credits also cover the separate component APIs (Parse, Rerank, Generate, LMUnit) | rate_limits: Not published by the provider (Rerank requests capped at 400,000 tokens each) | expires: None | category: trial",
       "signup_url": null,
       "docs_url": "https://contextual.ai/pricing/",
       "region": null,
@@ -17889,7 +17889,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-23T13:33:59+00:00",
+      "updated_at": "2026-12-25T11:38:03+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -18431,7 +18431,7 @@
         "checks_14d_ok": 0,
         "checks_14d_fail": 0
       },
-      "model_count": 5
+      "model_count": 6
     },
     {
       "slug": "experiential-labs",
@@ -18526,7 +18526,7 @@
       "keyless": false,
       "auth_type": "bearer",
       "standing": "unverified",
-      "free_notes": "free_type: renewing-quota | App Free plan: 8,000 credits/month (~7 min, up to 500 characters per generation). API: the s2.1-pro-free TTS model is priced at $0 (pay-as-you-go API, no subscription); the docs no longer state an end date or fair-use limits | rate_limits: API: 5 concurrent requests (Starter tier, <$100 paid). App Free plan: 500 characters per generation, 8,000 credits/month | expires: None | category: ongoing",
+      "free_notes": "free_type: renewing-quota | App Free plan: 8,000 credits/month (~7 min, up to 500 characters per generation). API: the s3-pro-free TTS model costs $0 under fair-use limits (no figures published), for testing, prototyping and development; it replaces s2.1-pro-free | rate_limits: API: 5 concurrent requests on pay-as-you-go. App Free plan: 500 characters per generation, 8,000 credits/month | expires: None | category: ongoing",
       "signup_url": "https://fish.audio/app/api-keys",
       "docs_url": "https://fish.audio/plan/",
       "region": null,
@@ -18536,7 +18536,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-23T13:33:59+00:00",
+      "updated_at": "2026-12-25T11:38:03+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -18574,6 +18574,34 @@
         "checks_14d_fail": 0
       },
       "model_count": 0
+    },
+    {
+      "slug": "flopmesh",
+      "name": "flopmesh",
+      "base_url": "https://api.flopmesh.com/v1",
+      "keyless": false,
+      "auth_type": "bearer",
+      "standing": "unverified",
+      "free_notes": "free_tier: truly_free | rate_limit: 30 requests/min and 4 concurrent requests per key (provider-stated) | daily_limit: Not published | signup: no | type: api",
+      "signup_url": "https://free-llm.com/provider/flopmesh",
+      "docs_url": "https://flopmesh.com/broker",
+      "region": null,
+      "privacy_tier": "public_free",
+      "data_policy": "unknown",
+      "sources": [
+        "freellm"
+      ],
+      "first_seen": "2026-12-25T11:38:03+00:00",
+      "updated_at": "2026-12-25T11:38:03+00:00",
+      "health": {
+        "success_count": 0,
+        "failure_count": 0,
+        "last_checked_at": null,
+        "last_ok_at": null,
+        "checks_14d_ok": 0,
+        "checks_14d_fail": 0
+      },
+      "model_count": 3
     },
     {
       "slug": "framer-free",
@@ -19116,7 +19144,7 @@
       "keyless": false,
       "auth_type": "bearer",
       "standing": "unverified",
-      "free_notes": "free_type: renewing-quota | Free of charge on the Free Tier: Gemini 4 Hydrogen, Gemini Helium, 3.8 Flash, 3.6 Flash, 3.5 Flash-Lite, 3.1 Flash-Lite, 3 Flash Preview, 2.5 Flash-Lite, embeddings, Flash TTS models and Gemma 4; 2.5 Pro and 2.5 Flash are deprecated and API access to the 2.5 models is limited to existing users | free_limits: requests_per_minute=200, requests_per_day=10000, scope=Free tier, Gemini Decision 1 on the Decisions API only (also 50,000 TPM). The page publishes no Free-tier numbers for other Gemini models; it says they are shown in AI Studio and vary by usage tier | rate_li",
+      "free_notes": "free_type: renewing-quota | Free of charge on the Free Tier: Gemini 4 Hydrogen, Gemini Helium, 3.8 Flash, 3.6 Flash, 3.5 Flash-Lite, 3.1 Flash-Lite, 3 Flash Preview, 2.5 Flash-Lite, Live 1, Transcribe 1, embeddings, Flash TTS models and Gemma 4; 2.5 Pro and 2.5 Flash are deprecated and API access to the 2.5 models is limited to existing users | free_limits: requests_per_minute=200, requests_per_day=10000, scope=Free tier, Gemini Decision 1 on the Decisions API only (also 50,000 TPM). The page publishes no Free-tier numbers for other Gemini models; it says they are shown in AI Studio and vary b",
       "signup_url": "https://aistudio.google.com/apikey",
       "docs_url": "https://ai.google.dev/gemini-api/docs/rate-limits",
       "region": "US",
@@ -19129,7 +19157,7 @@
         "awesome"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-24T14:15:30+00:00",
+      "updated_at": "2026-12-25T11:38:03+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -19138,7 +19166,7 @@
         "checks_14d_ok": 0,
         "checks_14d_fail": 0
       },
-      "model_count": 18
+      "model_count": 21
     },
     {
       "slug": "groq",
@@ -19263,7 +19291,7 @@
       "keyless": false,
       "auth_type": "bearer",
       "standing": "unverified",
-      "free_notes": "free_type: recurring-credit | Free CPU Basic + ZeroGPU for Spaces; Inference Providers has no included credit on the Free plan (credits must be purchased) — $2.00/mo is included only on PRO, and $2.00 per seat on Team/Enterprise | rate_limits: No RPM/TPM published, only credit amounts | expires: None | category: ongoing",
+      "free_notes": "free_type: renewing-quota | Free CPU Basic + ZeroGPU for Spaces (ZeroGPU: 5 minutes of GPU a day with a free account, 2 without one); Inference Providers has no included credit on the Free plan (credits must be purchased) — $2.00/mo is included only on PRO, and $2.00 per seat on Team/Enterprise | rate_limits: ZeroGPU: 5 minutes a day with a free account. No RPM/TPM published for Inference Providers, only credit amounts | expires: None | category: ongoing",
       "signup_url": "https://huggingface.co/settings/tokens",
       "docs_url": "https://huggingface.co/docs/inference-providers/en/pricing",
       "region": null,
@@ -19273,7 +19301,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-23T13:33:59+00:00",
+      "updated_at": "2026-12-25T11:38:03+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -19883,7 +19911,7 @@
       "keyless": false,
       "auth_type": "bearer",
       "standing": "unverified",
-      "free_notes": "free_type: trial-credit | One-time $2 in free API credit for every new organization on Liquid Console, usable on Liquid's own LFM text, vision and audio models and d1 decision models | rate_limits: Per organization and model; the limits are listed on the Models page of Liquid Console and are not published in the docs | expires: None | category: trial | free_type: Trial credits | Personal workspace starts with a one-time $2 trial credit, valid for 364 days with no card required initially. | timeout: Not published | access: api_key",
+      "free_notes": "free_type: trial-credit | One-time $2 in free API credit for each new Liquid Console account, no card needed, usable for 364 days on Liquid's own LFM text, vision and audio models and d1 decision models | rate_limits: Per organization and model; the limits are listed on the Models page of Liquid Console and are not published in the docs | expires: 364 days | category: trial | free_type: Trial credits | Personal workspace starts with a one-time $2 trial credit, valid for 364 days with no card required initially. | timeout: Not published | access: api_key",
       "signup_url": "https://console.liquid.ai",
       "docs_url": "https://www.liquid.ai/pricing",
       "region": null,
@@ -19894,7 +19922,7 @@
         "freeinference"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-23T13:33:59+00:00",
+      "updated_at": "2026-12-25T11:38:03+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -20367,13 +20395,13 @@
       "docs_url": "https://docs.mixlayer.com/credits-and-limits",
       "region": null,
       "privacy_tier": "public_free",
-      "data_policy": "unknown",
+      "data_policy": "no_train",
       "sources": [
         "freellmhub",
         "freellm"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-24T07:05:30+00:00",
+      "updated_at": "2026-12-25T11:38:03+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -20396,13 +20424,13 @@
       "docs_url": "https://moark.com/docs/getting-started",
       "region": null,
       "privacy_tier": "conditional",
-      "data_policy": "unknown",
+      "data_policy": "no_train",
       "sources": [
         "freellmhub",
         "freellm"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-23T13:33:59+00:00",
+      "updated_at": "2026-12-25T11:38:03+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -20509,7 +20537,7 @@
       "keyless": false,
       "auth_type": "bearer",
       "standing": "unverified",
-      "free_notes": "free_type: recurring-credit | $5/month usage credits in every workspace (Free plan) for the Moondream vision model — caption, query (VQA), detect, point | free_limits: requests_per_second=2, scope=Base Tier, the default for all API keys (10 req/sec once the account balance is at least $10); usage is also bounded by the Free plan's $5/month credit | rate_limits: 2 requests/sec on the free tier (10 req/sec with ≥$10 account balance); usage bounded by the $5/month credit | expires: None | category: ongoing",
+      "free_notes": "free_type: recurring-credit | $5/month usage credits in every workspace (Free plan) for the Moondream vision model — caption, query (VQA), detect, point, segment | free_limits: requests_per_second=2, scope=Base Tier, the default for all API keys (10 req/sec once the account balance is at least $10); usage is also bounded by the Free plan's $5/month credit | rate_limits: 2 requests/sec on the free tier (10 req/sec with ≥$10 account balance); usage bounded by the $5/month credit | expires: None | category: ongoing",
       "signup_url": "https://moondream.ai/c/cloud/api-keys",
       "docs_url": "https://moondream.ai/pricing",
       "region": null,
@@ -20519,7 +20547,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-23T13:33:59+00:00",
+      "updated_at": "2026-12-25T11:38:03+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -20533,7 +20561,7 @@
     {
       "slug": "morph",
       "name": "morph",
-      "base_url": null,
+      "base_url": "https://api.morphllm.com/v1",
       "keyless": false,
       "auth_type": "bearer",
       "standing": "unverified",
@@ -20547,7 +20575,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-23T15:26:12+00:00",
+      "updated_at": "2026-12-25T11:38:03+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -21299,7 +21327,7 @@
       "keyless": false,
       "auth_type": "bearer",
       "standing": "unverified",
-      "free_notes": "free_type: Promo free (limited time) | OpenCode Zen maintains a zero-cost promotional tier covering experimental open models across multiple modalities. | timeout: Not published | card required | access: api_key",
+      "free_notes": "free_type: Promo free (limited time) | OpenCode Zen maintains a zero-cost promotional tier covering experimental open models across multiple modalities. | timeout: Not published | access: api_key",
       "signup_url": "https://opencode.ai/v2/docs/console/models/",
       "docs_url": "https://opencode.ai/v2/docs/console/models/",
       "region": null,
@@ -21309,7 +21337,7 @@
         "freeinference"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-24T14:15:30+00:00",
+      "updated_at": "2026-12-25T11:38:03+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -21764,7 +21792,7 @@
         "freellm"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-24T07:05:30+00:00",
+      "updated_at": "2026-12-25T11:38:03+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -21773,7 +21801,7 @@
         "checks_14d_ok": 0,
         "checks_14d_fail": 0
       },
-      "model_count": 12
+      "model_count": 14
     },
     {
       "slug": "poolside",
@@ -21811,7 +21839,7 @@
       "keyless": false,
       "auth_type": "bearer",
       "standing": "unverified",
-      "free_notes": "free_type: trial-credit | One-time $2 of free starter credit for every new user account, spent at the listed per-token prices on public and sovereign open models (Swiss AI Apertus, AI Singapore SEA-LION, Allen AI Olmo, Bielik) | rate_limits: Free tier: 100 requests/minute per API key | expires: None | category: trial",
+      "free_notes": "free_type: trial-credit | One-time $2 of free starter credit for every new user account, spent at the listed per-token prices on public and sovereign open models (Swiss AI Apertus, AI Singapore SEA-LION, Bielik) | rate_limits: Free tier: 100 requests/minute per API key | expires: None | category: trial",
       "signup_url": "https://platform.publicai.co/settings/api-keys",
       "docs_url": "https://platform.publicai.co/plans",
       "region": null,
@@ -21821,7 +21849,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-23T13:33:59+00:00",
+      "updated_at": "2026-12-25T11:38:03+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -21830,7 +21858,7 @@
         "checks_14d_ok": 0,
         "checks_14d_fail": 0
       },
-      "model_count": 4
+      "model_count": 5
     },
     {
       "slug": "publicai",
@@ -21928,12 +21956,12 @@
       "docs_url": "https://reducto.ai/pricing",
       "region": null,
       "privacy_tier": "conditional",
-      "data_policy": "unknown",
+      "data_policy": "trains",
       "sources": [
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-23T13:33:59+00:00",
+      "updated_at": "2026-12-25T11:38:03+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -22037,7 +22065,7 @@
       "keyless": false,
       "auth_type": "bearer",
       "standing": "unverified",
-      "free_notes": "free_type: Rate-limited free | Starter plan is deprecated for new signups as of November 2026. Existing Starter builders keep a limited Free Mode allowance. | timeout: Not published | card required | access: bundled",
+      "free_notes": "free_type: Rate-limited free | Starter plan is deprecated for new signups as of November 2026. Existing Starter builders keep a limited Free Mode allowance. | timeout: Not published | access: bundled",
       "signup_url": "https://docs.replit.com/help/pricing-and-plans",
       "docs_url": "https://docs.replit.com/help/pricing-and-plans",
       "region": null,
@@ -22047,7 +22075,7 @@
         "freeinference"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-23T13:33:59+00:00",
+      "updated_at": "2026-12-25T11:38:03+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -22512,7 +22540,7 @@
         "checks_14d_ok": 0,
         "checks_14d_fail": 0
       },
-      "model_count": 4
+      "model_count": 6
     },
     {
       "slug": "sealion",
@@ -22606,7 +22634,7 @@
       "keyless": false,
       "auth_type": "bearer",
       "standing": "unverified",
-      "free_notes": "free_type: perpetual | China platform (siliconflow.cn): models marked free on the public pricing page, including Hunyuan-MT-7B, Xing4.0-29B and BAAI embedding models; no signup-credit allowance is used for this sample | rate_limits: Free models have fixed per-model limits, except models with dynamic rate limiting, whose limits follow model load; generic docs cite ranges of 1,000-10,000 RPM and 50,000-5,000,000 TPM for chat models — exact limits shown per model in the model square | expires: None | phone required | category: ongoing | free_tier: truly_free | rate_limit: Fixed limits on free mod",
+      "free_notes": "free_type: perpetual | China platform (siliconflow.cn): models marked free on the public pricing page, including Hunyuan-MT-7B, GLM-Z1-9B-0414 and BAAI embedding models; no signup-credit allowance is used for this sample | rate_limits: Free models have fixed per-model limits, except models with dynamic rate limiting, whose limits follow model load; generic docs cite ranges of 1,000-10,000 RPM and 50,000-5,000,000 TPM for chat models — exact limits shown per model in the model square | expires: None | phone required | category: ongoing | free_tier: truly_free | rate_limit: Fixed limits on free ",
       "signup_url": "https://cloud.siliconflow.cn/account/ak",
       "docs_url": "https://docs.siliconflow.cn/docs/userguide/faqs/rate-limit-and-upgradation",
       "region": "CN",
@@ -22620,7 +22648,7 @@
         "modelsdev"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-23T13:33:59+00:00",
+      "updated_at": "2026-12-25T11:38:03+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -22722,7 +22750,7 @@
       "keyless": false,
       "auth_type": "bearer",
       "standing": "unverified",
-      "free_notes": "free_type: renewing-quota | 500K characters/month TTS for Simba 3.0 and 3.2, 333K for Simba 3.5 (hard cap; pauses until next month), catalog voices, streaming and SSML | free_limits: requests_per_second=1, scope=Free plan, per account, shared across every text-to-speech endpoint (/v1/audio/speech, /v1/audio/stream, /v1/audio/stream/with-timestamps); also 3 concurrent requests and a burst of 10 | rate_limits: Free: 3 concurrent requests, 1 request/s sustained (burst 10); hard monthly cap, no top-ups | expires: None | category: ongoing",
+      "free_notes": "free_type: renewing-quota | 500K characters/month TTS for Simba 3.0 and 3.2, 333K for Simba 3.5 (hard cap; pauses until next month), catalog voices, streaming and SSML | free_limits: requests_per_second=1, scope=Free plan, per account, shared across every text-to-speech endpoint (/v1/audio/speech, /v1/audio/stream, /v1/audio/stream/with-timestamps, /v1/audio/stream/ws); also 3 concurrent requests and a burst of 10 | rate_limits: Free: 3 concurrent requests, 1 request/s sustained (burst 10); hard monthly cap, no top-ups | expires: None | category: ongoing",
       "signup_url": null,
       "docs_url": "https://speechify.ai/pricing",
       "region": null,
@@ -22732,7 +22760,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-23T13:33:59+00:00",
+      "updated_at": "2026-12-25T11:38:03+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -22806,7 +22834,7 @@
       "keyless": false,
       "auth_type": "bearer",
       "standing": "unverified",
-      "free_notes": "free_type: renewing-quota | qwen3-coder-30b only: 100,000 tokens and 50 requests on the first day, then 30,000 tokens and 25 requests a day, input and output counted, no card | free_limits: requests_per_minute=10, requests_per_day=25, tokens_per_day=30000, scope=qwen3-coder-30b, per key per minute; daily figures apply from the second day, after 50 requests and 100,000 tokens on the first | rate_limits: Free tier: 10 requests/min per key, 50 requests and 100,000 tokens on the first day, then 25 requests/day and 30,000 tokens/day; up to 4,096 output tokens per request; one allowance per Google a",
+      "free_notes": "free_type: renewing-quota | qwen3-coder-30b only: 100,000 tokens and 50 requests on the first day, then 30,000 tokens and 25 requests a day, input and output counted, no card | free_limits: requests_per_minute=10, requests_per_day=25, tokens_per_day=30000, scope=qwen3-coder-30b, per key per minute; daily figures apply from the second day, after 50 requests and 100,000 tokens on the first | rate_limits: Free tier: 10 requests/min per key, 50 requests and 100,000 tokens on the first day, then 25 requests/day and 30,000 tokens/day; up to 4,096 output tokens per request; one allowance per sign-in ",
       "signup_url": "https://synap402.com/account.html#keys",
       "docs_url": "https://synap402.com/free.html",
       "region": null,
@@ -22817,7 +22845,7 @@
         "freeinference"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-23T13:33:59+00:00",
+      "updated_at": "2026-12-25T11:38:03+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -23108,7 +23136,7 @@
         "checks_14d_ok": 0,
         "checks_14d_fail": 0
       },
-      "model_count": 5
+      "model_count": 8
     },
     {
       "slug": "uncensoredlabs",
@@ -23173,7 +23201,7 @@
       "keyless": false,
       "auth_type": "bearer",
       "standing": "unverified",
-      "free_notes": "free_type: renewing-quota | 250,000 characters TTS (~6 hours of audio) on the Free plan; the pricing page does not say whether the allowance is monthly | rate_limits: Free: 2 requests per second (the API docs, labelled Text-to-Speech API v7, list Free 2, Basic 8, Pro 32). Per-request size: /stream up to 1,000 characters, /speech up to 3,000, /synthesisTasks up to 500,000 | expires: None | category: ongoing",
+      "free_notes": "free_type: renewing-quota | 250,000 characters TTS (~6 hours of audio) on the Free plan; the homepage FAQ says Free plan characters reset on the 1st of every month | rate_limits: Free: 2 requests per second (the API docs, labelled Text-to-Speech API v7, list Free 2, Basic 8, Pro 32). Per-request size: /stream up to 1,000 characters, /speech up to 3,000, /synthesisTasks up to 500,000 | expires: None | category: ongoing",
       "signup_url": null,
       "docs_url": "https://unrealspeech.com/pricing",
       "region": null,
@@ -23183,7 +23211,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-23T13:33:59+00:00",
+      "updated_at": "2026-12-25T11:38:03+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -23201,7 +23229,7 @@
       "keyless": false,
       "auth_type": "bearer",
       "standing": "unverified",
-      "free_notes": "free_type: trial-credit | $150 in free credit, one time, on the Personal plan (no card); documents then bill per page, from $0.002 (Fast) and $0.010 (Balanced) to $0.030 (VLM), audio $0.015/min | rate_limits: No public values for result size, request rate or concurrent jobs on the Transform API; one document per request, 100 MB per document (50 MB for MCP clients) | expires: None | category: trial",
+      "free_notes": "free_type: trial-credit | $150 in free credit, one time, on the Personal plan (no card); documents then bill per page, $0.010 (Balanced) or $0.015 (Best), or $0.002 to $0.030 with the legacy strategies; audio $0.015/min, video $0.045/min | rate_limits: No public values for result size, request rate or concurrent jobs on the Transform API; one document per request, 100 MB per document (5 MiB for MCP uploads) | expires: None | category: trial",
       "signup_url": null,
       "docs_url": "https://unstructured.io/pricing",
       "region": null,
@@ -23211,7 +23239,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-23T13:33:59+00:00",
+      "updated_at": "2026-12-25T11:38:03+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -23349,13 +23377,13 @@
       "docs_url": "https://vercel.com/docs/ai-gateway/pricing",
       "region": null,
       "privacy_tier": "conditional",
-      "data_policy": "unknown",
+      "data_policy": "no_train",
       "sources": [
         "freellmhub",
         "freellm"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-23T13:33:59+00:00",
+      "updated_at": "2026-12-25T11:38:03+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -23364,7 +23392,7 @@
         "checks_14d_ok": 0,
         "checks_14d_fail": 0
       },
-      "model_count": 18
+      "model_count": 19
     },
     {
       "slug": "vertex",
@@ -23682,7 +23710,7 @@
       "keyless": false,
       "auth_type": "bearer",
       "standing": "unverified",
-      "free_notes": "free_type: trial-credit | Free plan with a default $100/month spending cap; each Forge plan includes an Inference allowance, but no Free amount is published (the pricing page shows \"Free credit for a limited time\" on the Pro plan, not on Free) | rate_limits: No RPM/TPM published; per-project and per-user concurrency limits (HTTP 429 when exceeded); default spending cap $100/month on the Free tier | expires: None | category: trial",
+      "free_notes": "free_type: trial-credit | Not confirmed: the usage docs say every Forge plan includes an Inference allowance, with no amount for Free, but the pricing page shows \"Upgrade to Pro\" for Inference on the Free plan and a $5/month credit, for a limited time, only on Pro | rate_limits: No RPM/TPM published; per-project and per-user concurrency limits (HTTP 429 when exceeded); hard limit of $100/month on the Free plan (HTTP 402 when reached) | expires: None | category: trial",
       "signup_url": null,
       "docs_url": "https://docs.coreweave.com/products/inference/serverless/usage-limits",
       "region": null,
@@ -23692,7 +23720,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-23T13:33:59+00:00",
+      "updated_at": "2026-12-25T11:38:03+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -23701,7 +23729,7 @@
         "checks_14d_ok": 0,
         "checks_14d_fail": 0
       },
-      "model_count": 10
+      "model_count": 11
     },
     {
       "slug": "windsurf",
