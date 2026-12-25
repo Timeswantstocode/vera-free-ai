@@ -1,0 +1,897 @@
+{
+  "generated_at": "2026-12-25T11:39:49+00:00",
+  "promos": [
+    {
+      "slug": "google-ai-student",
+      "name": "google-ai-student",
+      "summary": "Google AI Pro / AI Plus Student Offer",
+      "free_notes": "Promo; redeem by 2026-12-31 (redemption deadline - the 12 free months start at redemption). Eligible US college students (18+, higher-ed, SheerID, personal Google account, not school-issued, qualifying payment method) get 12 months Google AI Pro free, then $19.99/mo unless cancelled; eligible students in 140+ markets outside US (excl. Bolivia, Albania, Canada, Macau, Hong Kong, Tunisia) get 12 months Google AI Plus free, then $4.99/mo. One-time trial per eligible student. NOT API credits: consum",
+      "expires_at": "2026-12-31",
+      "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai/",
+      "signup_url": "https://one.google.com/ai-student",
+      "base_url": null,
+      "risk_tier": "promo",
+      "source": "research:change-watch",
+      "privacy_tier": "conditional",
+      "data_policy": "unknown",
+      "models": []
+    },
+    {
+      "slug": "qiniu-conatus",
+      "name": "qiniu-conatus",
+      "summary": "Qiniu Cloud Conatus Free",
+      "free_notes": "Promo; runs 2026-10-24 00:00 to 2026-12-31 23:59 Beijing time. Recurring daily quota: 100M tokens/day for logged-in, real-name-verified, non-risk-flagged mainland-China accounts; 1B/day after any single settled top-up > CNY 100 (multiple top-ups, packs, subscriptions do not count). Input+output incl. cached input count; shared across all API keys; resets 00:00 Beijing, no rollover. No paid overage/fallback; model stops at end. Overseas accounts unsupported.",
+      "expires_at": "2026-12-31",
+      "source_url": "https://www.qiniu.com/ai/free-models/conatus-2026",
+      "signup_url": "https://portal.qiniu.com/",
+      "base_url": "https://api.qnaigc.com/v1",
+      "risk_tier": "promo",
+      "source": "research:change-watch",
+      "privacy_tier": "conditional",
+      "data_policy": "unknown",
+      "models": [
+        {
+          "model_id": "qiniu/conatus-free",
+          "display_name": "Conatus Free",
+          "context_window": 1000000
+        }
+      ],
+      "standing": "unverified",
+      "provider_slug": "qiniu-ai"
+    },
+    {
+      "slug": "tencent-tokenhub",
+      "name": "tencent-tokenhub",
+      "summary": "Tencent Cloud TokenHub New User Free Trial",
+      "free_notes": "Promo; campaign valid until 2026-12-31 (may be extended). One-time per root account: 1M free tokens per eligible language/multimodal-understanding model, once per model, via Model Gallery -> New User Free Trial or auto-claim on first call. Docs say quota valid 1 year from claim; promo page says 90 days - assume 90. Each claim freezes USD 30 (Hunyuan LLM) or USD 10 (other LLMs) of account balance, refunded after endpoint deletion. Shared root-account quota; stops at 0 unless postpaid enabled (bil",
+      "expires_at": "2026-12-31",
+      "source_url": "https://www.tencentcloud.com/document/product/1300/80423",
+      "signup_url": "https://console.tencentcloud.com/tokenhub/models",
+      "base_url": "https://tokenhub-intl.tencentcloudmaas.com/v1",
+      "risk_tier": "promo",
+      "source": "research:change-watch",
+      "privacy_tier": "conditional",
+      "data_policy": "unknown",
+      "models": [
+        {
+          "model_id": "deepseek-v4-flash",
+          "display_name": "DeepSeek V4 Flash",
+          "context_window": null
+        },
+        {
+          "model_id": "deepseek-v4-pro",
+          "display_name": "DeepSeek V4 Pro",
+          "context_window": null
+        },
+        {
+          "model_id": "glm-5.2",
+          "display_name": "GLM 5.2",
+          "context_window": null
+        },
+        {
+          "model_id": "kimi-k2.6",
+          "display_name": "Kimi K2.6",
+          "context_window": null
+        },
+        {
+          "model_id": "minimax-m3",
+          "display_name": "MiniMax M3",
+          "context_window": null
+        },
+        {
+          "model_id": "hy4-preview",
+          "display_name": "Hy4 Preview",
+          "context_window": null
+        }
+      ],
+      "standing": "unverified",
+      "provider_slug": "tencent-tokenhub"
+    },
+    {
+      "slug": "sybil",
+      "name": "sybil",
+      "summary": "Sybil (Manifold Labs) Free Preview",
+      "free_notes": "Free preview for every model in chat and API until 2027-01-01 09:00 AM Pacific Time; after that paid plans/credits only, no free plan. Recurring during preview: no credits charged, no token quota stated; free accounts get per-minute + concurrency limits returned in X-RateLimit-* headers (shared per network per tracker). API key required; email or Google signup. 32 MiB request cap, n=1, 30-min max generation; idle models wake on first request. Free requests may be stored while promo runs.",
+      "expires_at": "2027-01-01",
+      "source_url": "https://sybil.com/pricing",
+      "signup_url": "https://sybil.com/sign-up",
+      "base_url": "https://api.hub.sybil.com/v1",
+      "risk_tier": "promo",
+      "source": "research:change-watch",
+      "privacy_tier": "conditional",
+      "data_policy": "unknown",
+      "models": [
+        {
+          "model_id": "zai-org/GLM-5.3-Flash",
+          "display_name": "GLM 5.3 Flash",
+          "context_window": 262144
+        },
+        {
+          "model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "display_name": "DeepSeek V4.1 Flash 1214",
+          "context_window": 262144
+        },
+        {
+          "model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+          "display_name": "DeepSeek V4.1 Flash 1017",
+          "context_window": 262144
+        },
+        {
+          "model_id": "MiniMaxAI/MiniMax-M3.1-Flash",
+          "display_name": "MiniMax M3.1 Flash",
+          "context_window": 524288
+        },
+        {
+          "model_id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+          "display_name": "Nemotron 3.5 Super VL",
+          "context_window": 1000000
+        },
+        {
+          "model_id": "Qwen/Qwen3-8B",
+          "display_name": "Qwen3 8B",
+          "context_window": 40960
+        }
+      ]
+    },
+    {
+      "slug": "openrouter-glm-5-3-free",
+      "name": "openrouter-glm-5-3-free",
+      "summary": "OpenRouter - Z.ai GLM 5.3 (free)",
+      "free_notes": "Promo free model variant retiring 2027-01-07 (paid z-ai/glm-5.3 endpoints remain). Recurring request caps on :free models: 20 req/min and 50 req/day if account purchased < $10 credits all-time, 1,000 req/day at >= $10; account-wide across all free models, resets daily UTC. OpenRouter account + API key required; free route served by Decart (FP4); negative balance can 402 even on free models; EU in-region routing unavailable. 1,048,576-token context, up to 943,718 completion tokens; reasoning alwa",
+      "expires_at": "2027-01-07",
+      "source_url": "https://openrouter.ai/z-ai/glm-5.3:free",
+      "signup_url": "https://openrouter.ai/settings/keys",
+      "base_url": "https://openrouter.ai/api/v1",
+      "risk_tier": "promo",
+      "source": "research:change-watch",
+      "privacy_tier": "conditional",
+      "data_policy": "unknown",
+      "models": [
+        {
+          "model_id": "z-ai/glm-5.3:free",
+          "display_name": "Z.ai: GLM 5.3 (free)",
+          "context_window": 1048576
+        }
+      ],
+      "standing": "unverified",
+      "provider_slug": "openrouter"
+    },
+    {
+      "slug": "cline",
+      "name": "cline",
+      "summary": "Cline (Replit acquisition wind-down)",
+      "free_notes": "Wind-down status change; expires 2027-01-15 (Cline credits and ClinePass end; sign-in/dashboard stop; account data deleted by 2027-02-12). New account sign-ups closed 2026-12-16; no new credits/ClinePass sales or orgs; existing accounts only. Rotating free model promos in Cline IDE extension/CLI only - NOT supported through the Cline API; free usage may be used to improve model quality. Tool-bound, no API base_url; not usable for fresh API keys.",
+      "expires_at": "2027-01-15",
+      "source_url": "https://docs.cline.bot/joining-replit",
+      "signup_url": "https://app.cline.bot",
+      "base_url": null,
+      "risk_tier": "promo",
+      "source": "research:change-watch",
+      "privacy_tier": "conditional",
+      "data_policy": "trains",
+      "models": [
+        {
+          "model_id": "nemotron-3.5-super-vl-120b-a12b",
+          "display_name": "Nemotron 3.5 Super VL 120B A12B",
+          "context_window": null
+        },
+        {
+          "model_id": "nemotron-3.5-lightning",
+          "display_name": "Nemotron 3.5 Lightning",
+          "context_window": null
+        }
+      ]
+    },
+    {
+      "slug": "openference",
+      "name": "openference",
+      "summary": "Openference Free Models",
+      "free_notes": "Limited-time free models on shared gateway (per-model windows, not per-account trial). DeepSeek-V4.1-Flash-1214-Free free through 2027-01-31 UTC inclusive (last free day); DeepSeek-V4.1-Flash-1017-Free and Qwen4-35B-A3B-Uncensored-Free free through 2026-12-31. Free calls never spend plan allowance/credits, but non-plan accounts need >= $1 credit balance on file (never spent on free calls); plan subscribers exempt. Streaming required (400 streaming_required); 30 RPM shared account counter + in-fl",
+      "expires_at": "2027-01-31",
+      "source_url": "https://openference.com/free-ai-api",
+      "signup_url": "https://openference.com",
+      "base_url": "https://api.openference.com/v1",
+      "risk_tier": "promo",
+      "source": "research:change-watch",
+      "privacy_tier": "conditional",
+      "data_policy": "unknown",
+      "models": [
+        {
+          "model_id": "DeepSeek-V4.1-Flash-1214-Free",
+          "display_name": "DeepSeek V4.1 Flash 1214 Free",
+          "context_window": 1048576
+        },
+        {
+          "model_id": "DeepSeek-V4.1-Flash-1017-Free",
+          "display_name": "DeepSeek V4.1 Flash 1017 Free",
+          "context_window": 1048576
+        },
+        {
+          "model_id": "Qwen4-35B-A3B-Uncensored-Free",
+          "display_name": "Qwen4 35B A3B Uncensored Free",
+          "context_window": 524288
+        }
+      ]
+    },
+    {
+      "slug": "inferaft",
+      "name": "inferaft",
+      "summary": "Inferaft Free Daily Tokens",
+      "free_notes": "Promo until 2027-03-30. Recurring daily quota: 5,000,000 free tokens/day on DeepSeek V4.1 Flash (input+output, resets 00:00 UTC), up to 2,000,000 in any 5 hours; Google sign-in required, no card/plan; 2 concurrent requests on free daily tokens (paying requests go first; busy requests may wait up to 120s). Free covers only deepseek-v4.1-flash (serving December checkpoint 1214); other models and speed lane need plan (Lite $10/30 days+) or credits. No rollover; offer can change before 2027-03-30.",
+      "expires_at": "2027-03-30",
+      "source_url": "https://inferaft.com/pricing",
+      "signup_url": "https://inferaft.com/dashboard",
+      "base_url": "https://inferaft.com/v1",
+      "risk_tier": "promo",
+      "source": "research:change-watch",
+      "privacy_tier": "conditional",
+      "data_policy": "unknown",
+      "models": [
+        {
+          "model_id": "deepseek-v4.1-flash",
+          "display_name": "DeepSeek V4.1 Flash (1214)",
+          "context_window": 1048560
+        }
+      ],
+      "standing": "unverified",
+      "provider_slug": "inferaft"
+    },
+    {
+      "slug": "alibaba",
+      "name": "alibaba",
+      "summary": "Alibaba Cloud Model Studio",
+      "free_notes": "One-time signup credit/trial: first-time Model Studio activation in Singapore grants 1,000,000 free tokens per eligible model (e.g., qwen3.8-max, qwen3.7-plus) for 90 days. Gates: mobile/phone verification, payment method (card or PayPal by country), and Singapore region. Enable Free Quota Only to auto-stop at the grant; otherwise usage is billed after expiry or exhaustion. ToS caution.",
+      "expires_at": null,
+      "source_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "signup_url": "https://bailian.console.alibabacloud.com/",
+      "base_url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+      "risk_tier": "promo",
+      "source": "research:omniroute-uncapped-trials",
+      "privacy_tier": "conditional",
+      "data_policy": "unknown",
+      "models": [
+        {
+          "model_id": "qwen3.8-max",
+          "display_name": "Qwen 3.8 Max",
+          "context_window": 1000000
+        },
+        {
+          "model_id": "qwen3.7-plus",
+          "display_name": "Qwen 3.7 Plus",
+          "context_window": 1000000
+        }
+      ],
+      "standing": "unverified",
+      "provider_slug": "alibaba-model-studio"
+    },
+    {
+      "slug": "arka-builditomi",
+      "name": "arka-builditomi",
+      "summary": "Arka (BuildItOmi)",
+      "free_notes": "New launch + status change: API live 2026-12-21; Arka 1.1 is current model as of 2026-12-23 (arka-1.0 is a retired alias answered as arka-1.1). Official limits page (fetched 2026-12-23): 1,000,000 free tokens per account (input+output), given ONCE, does not reset; no card; no per-minute/concurrency limit. This supersedes the Dec-21 launch post/DEV article claiming 200,000 free tokens/day + 60 RPM + 8 concurrent - treat the daily 200K figure as superseded/unverified. Beyond free: $0.10/M in, $0.4",
+      "expires_at": null,
+      "source_url": "https://arka.builditomi.com/limits",
+      "signup_url": "https://auth.builditomi.com/signup?next=%2Farka%2Fkeys",
+      "base_url": "https://api.builditomi.com/v1",
+      "risk_tier": "promo",
+      "source": "research:change-watch",
+      "privacy_tier": "public_free",
+      "data_policy": "no_train",
+      "models": [
+        {
+          "model_id": "arka-1.1",
+          "display_name": "Arka 1.1",
+          "context_window": 262144
+        },
+        {
+          "model_id": "arka-1.0",
+          "display_name": "Arka 1.0 (alias)",
+          "context_window": 262144
+        }
+      ]
+    },
+    {
+      "slug": "bazaarlink",
+      "name": "bazaarlink",
+      "summary": "BazaarLink Free Models",
+      "free_notes": "Promo/free gateway; catalogue changes often (snapshot 2026-12-23 13:29 UTC: 5 free models). Shared per-account allowance: no credit = 10 RPM + 60 weighted units/day; with credit = 20 RPM + 120 weighted units/day; resets 00:00 UTC; longer inputs cost more units; site-wide 20 RPM cap; 2 concurrent free requests; extra IP guard. Free key signup, no card/no waitlist. Over quota returns 429 unless paid fallback enabled and account has credit (X-Free-Fallback: false forces 429). No stated expiry. Beam",
+      "expires_at": null,
+      "source_url": "https://bazaarlink.ai/free",
+      "signup_url": "https://bazaarlink.ai/keys",
+      "base_url": "https://api.bazaarlink.ai/v1",
+      "risk_tier": "promo",
+      "source": "research:change-watch",
+      "privacy_tier": "conditional",
+      "data_policy": "unknown",
+      "models": [
+        {
+          "model_id": "qwen/qwen3.7-flash",
+          "display_name": "Qwen3.7 Flash",
+          "context_window": 1000000
+        },
+        {
+          "model_id": "deepseek/deepseek-flash-free",
+          "display_name": "DeepSeek Flash Free",
+          "context_window": 1048576
+        },
+        {
+          "model_id": "reflection/beam-contributor",
+          "display_name": "Beam Contributor (Reflection AI)",
+          "context_window": 1048576
+        },
+        {
+          "model_id": "nvidia/nemotron-3.5-lightning-free",
+          "display_name": "Nemotron 3.5 Lightning Free",
+          "context_window": 1000000
+        },
+        {
+          "model_id": "stealth/glyph-cluster",
+          "display_name": "Glyph Cluster (stealth)",
+          "context_window": 256000
+        }
+      ],
+      "standing": "unverified",
+      "provider_slug": "bazaarlink"
+    },
+    {
+      "slug": "bf16",
+      "name": "bf16",
+      "summary": "bf16.ai",
+      "free_notes": "$0.20 one-time trial credit granted once email is verified, valid 30 days, no card; free rate limits 3 concurrent/180 RPM (full context per request). Catalog is uncensored/abliterated open-weight models (DeepSeek V4.1 Flash 1214, GLM-5.3, Kimi K3.1 Pro, Qwen4 35B); then prepaid PAYG from $10, credits never expire. ZDR: prompts/tool calls/completions never persisted or used for training.",
+      "expires_at": null,
+      "source_url": "https://bf16.ai/pricing",
+      "signup_url": "https://bf16.ai",
+      "base_url": "https://api.bf16.ai/v1",
+      "risk_tier": "promo",
+      "source": "research:longtail-2026",
+      "privacy_tier": "conditional",
+      "data_policy": "no_train",
+      "models": [
+        {
+          "model_id": "deepseek/deepseek-v4.1-flash-uncensored",
+          "display_name": "DeepSeek V4.1 Flash 1214 (Uncensored)",
+          "context_window": 1000000
+        },
+        {
+          "model_id": "qwen/qwen4-35b-a3b-uncensored",
+          "display_name": "Qwen4 35B A3B (Uncensored)",
+          "context_window": 1000000
+        },
+        {
+          "model_id": "zai-org/glm-5.3-flash-uncensored",
+          "display_name": "GLM-5.3 Flash Vision (Uncensored)",
+          "context_window": 1000000
+        }
+      ],
+      "standing": "unverified",
+      "provider_slug": "bf16"
+    },
+    {
+      "slug": "byteplus",
+      "name": "byteplus",
+      "summary": "BytePlus ModelArk",
+      "free_notes": "One-time trial credit: new, authenticated BytePlus accounts get 500,000 free tokens per eligible model, calculated separately per model and shared under the primary account. Gate: register and authenticate/identity verification; new accounts only. Enable Free Tokens Only mode to pause at quota. Plugins, knowledge bases, batch inference, and cache storage fees are excluded. ToS caution.",
+      "expires_at": null,
+      "source_url": "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/free-inference-quota",
+      "signup_url": "https://console.byteplus.com/auth/signup",
+      "base_url": "https://ark.ap-southeast.bytepluses.com/api/v3",
+      "risk_tier": "promo",
+      "source": "research:omniroute-uncapped-trials",
+      "privacy_tier": "conditional",
+      "data_policy": "unknown",
+      "models": [
+        {
+          "model_id": "dola-seed-2-1-turbo-260628",
+          "display_name": "Dola Seed 2.1 Turbo",
+          "context_window": 128000
+        },
+        {
+          "model_id": "seed-2-0-pro-260328",
+          "display_name": "Seed 2.0 Pro",
+          "context_window": 128000
+        },
+        {
+          "model_id": "deepseek-v4-1-flash-261017",
+          "display_name": "DeepSeek V4.1 Flash",
+          "context_window": 128000
+        },
+        {
+          "model_id": "glm-5-3-flash-260828",
+          "display_name": "GLM 5.3 Flash",
+          "context_window": 128000
+        }
+      ],
+      "standing": "unverified",
+      "provider_slug": "byteplus-modelark"
+    },
+    {
+      "slug": "cerebras",
+      "name": "cerebras",
+      "summary": "Cerebras",
+      "free_notes": "One-time trial credit: a valid payment method unlocks a $5 promotional credit that expires 30 days after activation. API and Playground pause when the credit expires or is exhausted unless PayGo credits are purchased; no automatic enrollment or charge. Positioned for development, evaluation, and experimentation, not production.",
+      "expires_at": null,
+      "source_url": "https://www.cerebras.ai/pricing",
+      "signup_url": "https://cloud.cerebras.ai/",
+      "base_url": "https://api.cerebras.ai/v1",
+      "risk_tier": "promo",
+      "source": "research:omniroute-uncapped-trials",
+      "privacy_tier": "conditional",
+      "data_policy": "unknown",
+      "models": [
+        {
+          "model_id": "gpt-oss-120b",
+          "display_name": "GPT OSS 120B",
+          "context_window": null
+        }
+      ],
+      "standing": "unverified",
+      "provider_slug": "cerebras"
+    },
+    {
+      "slug": "dahl",
+      "name": "dahl",
+      "summary": "Dahl",
+      "free_notes": "One-time signup credit: new accounts get a 100M-token pool shared across models; allocate tokens to an API key before use (new account keys start at 0). Unfunded accounts lose unused free tokens after 7 days without a request. Resale requires written approval; ToS caution. Base URL and models verified live.",
+      "expires_at": null,
+      "source_url": "https://inference.dahl.global/docs/tokens",
+      "signup_url": "https://inference.dahl.global/tokens",
+      "base_url": "https://inference.dahl.global/v1",
+      "risk_tier": "promo",
+      "source": "research:omniroute-uncapped-trials",
+      "privacy_tier": "conditional",
+      "data_policy": "unknown",
+      "models": [
+        {
+          "model_id": "MiniMaxAI/MiniMax-M2.7",
+          "display_name": "MiniMax M2.7",
+          "context_window": 200000
+        },
+        {
+          "model_id": "deepseek-ai/DeepSeek-V4-Flash-0731",
+          "display_name": "DeepSeek V4 Flash",
+          "context_window": 200000
+        },
+        {
+          "model_id": "zai-org/GLM-5.3-Flash",
+          "display_name": "GLM 5.3 Flash",
+          "context_window": 200000
+        }
+      ],
+      "standing": "unverified",
+      "provider_slug": "dahl-inference"
+    },
+    {
+      "slug": "dl-new",
+      "name": "dl-new",
+      "summary": "dl.new Free",
+      "free_notes": "New launch (Dec 3 2026; Free plan public Dec 6 2026). Recurring weekly quota: 10M DeepSeek V4.1 Flash tokens/week counted with 95.5% caching applied (cached input counts as 2% of a token, fresh input/output 100%; low cache-hit sessions burn quota much faster); resets Monday 00:00 UTC; requests pause at cap, no overage. GitHub sign-in required (account age checked), one Free account per person, no card. Free is DeepSeek-only (deepseek/deepseek-v4.1-flash-1214), standard route >=60 tok/s (slower t",
+      "expires_at": null,
+      "source_url": "https://dl.new/free",
+      "signup_url": "https://dl.new/keys",
+      "base_url": "https://api.dl.new/v1",
+      "risk_tier": "promo",
+      "source": "research:change-watch",
+      "privacy_tier": "conditional",
+      "data_policy": "unknown",
+      "models": [
+        {
+          "model_id": "deepseek/deepseek-v4.1-flash-1214",
+          "display_name": "DeepSeek V4.1 Flash 1214",
+          "context_window": null
+        }
+      ],
+      "standing": "unverified",
+      "provider_slug": "dl-new"
+    },
+    {
+      "slug": "gonkarouter",
+      "name": "gonkarouter",
+      "summary": "GonkaRouter",
+      "free_notes": "One-time signup credit: new accounts get 1M free tokens, shared across models and used before paid balance; email or Google sign-in, no credit card required. Credit expiration is unpublished. Operator's legal entity is not published (OmniRoute caveat); ToS caution. Base URL from OmniRoute 3.8.56 registry; /v1/models returned 401 unauthenticated on 2026-12-23.",
+      "expires_at": null,
+      "source_url": "https://gonkarouter.io/pricing",
+      "signup_url": "https://gonkarouter.io/dashboard",
+      "base_url": "https://api.gonkarouter.io/v1",
+      "risk_tier": "promo",
+      "source": "research:omniroute-uncapped-trials",
+      "privacy_tier": "conditional",
+      "data_policy": "unknown",
+      "models": [
+        {
+          "model_id": "zai-org/GLM-5.3-Flash",
+          "display_name": "GLM 5.3 Flash",
+          "context_window": null
+        },
+        {
+          "model_id": "deepseek-ai/DeepSeek-V4-Flash-0731",
+          "display_name": "DeepSeek V4 Flash",
+          "context_window": null
+        },
+        {
+          "model_id": "MiniMaxAI/MiniMax-M2.7",
+          "display_name": "MiniMax M2.7",
+          "context_window": null
+        }
+      ]
+    },
+    {
+      "slug": "hackrouter",
+      "name": "hackrouter",
+      "summary": "hackrouter",
+      "free_notes": "New accounts get $1.00 free credit once per email (homepage; pricing summary inconsistently lists $0.03), no plan, failed requests $0; top-ups $5-$500, paid credit never expires. 7 models incl. DeepSeek V4.1 Flash, Kimi K3.1 Pro, GLM 5.3/Flash, Qwen4 35B at per-token list prices. Privacy: does not store prompts/answers, only billing/debug metadata; free credit is one-time, not a recurring tier.",
+      "expires_at": null,
+      "source_url": "https://hackrouter.ai/",
+      "signup_url": "https://hackrouter.ai",
+      "base_url": "https://api.hackrouter.ai/v1",
+      "risk_tier": "promo",
+      "source": "research:longtail-2026",
+      "privacy_tier": "conditional",
+      "data_policy": "unknown",
+      "models": [
+        {
+          "model_id": "deepseek-v4.1-flash",
+          "display_name": "DeepSeek V4.1 Flash",
+          "context_window": 1048576
+        },
+        {
+          "model_id": "qwen4-35b-uncensored",
+          "display_name": "Qwen4 35B Uncensored",
+          "context_window": 1000000
+        },
+        {
+          "model_id": "glm-5.3-flash",
+          "display_name": "GLM 5.3 Flash",
+          "context_window": 200000
+        }
+      ],
+      "standing": "unverified",
+      "provider_slug": "hackrouter"
+    },
+    {
+      "slug": "ilmu",
+      "name": "ilmu",
+      "summary": "ILMU API - Claw Free (YTL AI Labs, Malaysia)",
+      "free_notes": "Malaysian platform by YTL AI Labs. 'Claw Free' plan (RM 0) grants a one-time token allocation on ilmu-nemo-nano and nemo-super (Super consumes 3x tokens), expires 30 days after redemption, 200-seat limit, phone verification required; must be redeemed before buying any paid plan. No recurring free tier. OpenAI-compatible at https://api.ilmu.ai/v1; vendor states requests are never used to train or fine-tune models.",
+      "expires_at": null,
+      "source_url": "https://console.ilmu.ai/pricing",
+      "signup_url": "https://console.ilmu.ai/signup",
+      "base_url": "https://api.ilmu.ai/v1",
+      "risk_tier": "promo",
+      "source": "research:asia-pacific",
+      "privacy_tier": "conditional",
+      "data_policy": "no_train",
+      "models": [
+        {
+          "model_id": "ilmu-nemo-nano",
+          "display_name": "ILMU-Nemo-Nano",
+          "context_window": 256000
+        },
+        {
+          "model_id": "nemo-super",
+          "display_name": "Nemo-Super",
+          "context_window": 256000
+        }
+      ]
+    },
+    {
+      "slug": "kimi-cn",
+      "name": "kimi-cn",
+      "summary": "Kimi API / Moonshot AI (China)",
+      "free_notes": "Trial credit after first top-up: domestic users on platform.kimi.com with real-name verification can claim a CNY 15 voucher (registration/verification alone does not grant it); valid 3 months; applies to kimi-k3.1-pro and kimi-k3, not highspeed. Mainland phone + real-name (ID + face); zero-top-up accounts stay Tier0. Official sample prompt refuses sexual-violence content (NSFW blocked).",
+      "expires_at": null,
+      "source_url": "https://www.kimi.com/help/kimi-api/api-free-trial",
+      "signup_url": "https://platform.kimi.com/",
+      "base_url": "https://api.moonshot.cn/v1",
+      "risk_tier": "promo",
+      "source": "research:china-hubs",
+      "privacy_tier": "conditional",
+      "data_policy": "unknown",
+      "models": [
+        {
+          "model_id": "kimi-k3.1-pro",
+          "display_name": "Kimi K3.1 Pro",
+          "context_window": 1048576
+        },
+        {
+          "model_id": "kimi-k3",
+          "display_name": "Kimi K3",
+          "context_window": 1048576
+        },
+        {
+          "model_id": "kimi-k2.7-code",
+          "display_name": "Kimi K2.7 Code",
+          "context_window": 262144
+        },
+        {
+          "model_id": "kimi-k2.6",
+          "display_name": "Kimi K2.6",
+          "context_window": 262144
+        }
+      ]
+    },
+    {
+      "slug": "naver-clova-studio",
+      "name": "naver-clova-studio",
+      "summary": "NAVER Cloud Platform - CLOVA Studio (HyperCLOVA X)",
+      "free_notes": "Trial credit, not a recurring free tier: new NAVER Cloud Platform members get a one-time KRW 100,000 discount credit valid 3 months for all NCP services (marketplace and free/trial products excluded); requires registering a payment method and cannot be combined with other discounts. Usable for pay-as-you-go CLOVA Studio / HyperCLOVA X API usage. OpenAI-compatible base https://clovastudio.stream.ntruss.com/v1/openai (native v3 API uses CLOVA format).",
+      "expires_at": null,
+      "source_url": "https://www.ncloud.com/main/creditEvent",
+      "signup_url": "https://www.ncloud.com/main/creditEvent",
+      "base_url": "https://clovastudio.stream.ntruss.com/v1/openai",
+      "risk_tier": "promo",
+      "source": "research:asia-pacific",
+      "privacy_tier": "conditional",
+      "data_policy": "unknown",
+      "models": [
+        {
+          "model_id": "HCX-007",
+          "display_name": "HyperCLOVA X HCX-007",
+          "context_window": 128000
+        },
+        {
+          "model_id": "HCX-005",
+          "display_name": "HyperCLOVA X HCX-005",
+          "context_window": 128000
+        },
+        {
+          "model_id": "HCX-DASH-002",
+          "display_name": "HyperCLOVA X HCX-DASH-002",
+          "context_window": 32000
+        }
+      ]
+    },
+    {
+      "slug": "oathbreaker",
+      "name": "oathbreaker",
+      "summary": "Oathbreaker",
+      "free_notes": "New accounts get one-time $0.10 trial credit on first API key (one per person, no card; shared daily limit; desktop/MCP keys excluded); beyond trial prepaid from $5, no free tier. Promo through 2026-12-25 05:00 UTC: monthly members (from $20/mo) get oathbreaker-deepseek-v4.1-flash-1214 free up to ~$9/day (2 concurrent, 20 RPM). Uncensored models; no zero-retention/provider-training guarantee.",
+      "expires_at": null,
+      "source_url": "https://oathbreaker.ai/llms.txt",
+      "signup_url": "https://oathbreaker.ai",
+      "base_url": "https://oathbreaker.ai/v1",
+      "risk_tier": "promo",
+      "source": "research:longtail-2026",
+      "privacy_tier": "conditional",
+      "data_policy": "unknown",
+      "models": [
+        {
+          "model_id": "oathbreaker-deepseek-v4.1-flash-1214",
+          "display_name": "Oathbreaker DeepSeek V4.1 Flash 1214 (Abliterated)",
+          "context_window": 524288
+        },
+        {
+          "model_id": "oathbreaker-glm-5.3-flash",
+          "display_name": "Oathbreaker Flash - GLM 5.3 Flash (Abliterated)",
+          "context_window": 1048576
+        },
+        {
+          "model_id": "oathbreaker-qwen4-35b-a3b",
+          "display_name": "Oathbreaker Qwen4 35B-A3B (Abliterated)",
+          "context_window": 524288
+        }
+      ]
+    },
+    {
+      "slug": "openscale",
+      "name": "openscale",
+      "summary": "OpenScale",
+      "free_notes": "New accounts get $1 free credit to try the API, no card (pricing: 'Free credit to start'; signup: 'Start with $1 free to try. No card needed.'); first top-up within 7 days adds up to $100 bonus ($10→$2, $50→$15, $250→$100); startup program: $50 to start + 1:1 first top-up match up to $1k + 50% bonus 6 months (up to $5k). Paid per-token open-model cloud; no training on prompts, never sold.",
+      "expires_at": null,
+      "source_url": "https://openscale.so/pricing",
+      "signup_url": "https://app.openscale.so/signup",
+      "base_url": "https://api.openscale.so/v1",
+      "risk_tier": "promo",
+      "source": "research:longtail-2026",
+      "privacy_tier": "conditional",
+      "data_policy": "no_train",
+      "models": [
+        {
+          "model_id": "deepseek/deepseek-v4.1-flash",
+          "display_name": "DeepSeek V4.1 Flash",
+          "context_window": null
+        },
+        {
+          "model_id": "z-ai/glm-5.3-flash",
+          "display_name": "GLM 5.3 Flash",
+          "context_window": null
+        },
+        {
+          "model_id": "qwen/qwen3.8-27b",
+          "display_name": "Qwen3.8 27B",
+          "context_window": null
+        }
+      ]
+    },
+    {
+      "slug": "regolo",
+      "name": "regolo",
+      "summary": "Regolo AI",
+      "free_notes": "One-time trial credit: card-free trial lasts 30 days and grants 1M weighted tokens per day (30M weighted total) for new accounts; gpt-oss-120b uses a 1× multiplier. Daily and rate limits apply; unused daily tokens do not roll over or become recurring. Trial API key from regolo.ai; official site was unreachable on 2026-12-23, so evidence is from OmniRoute 3.8.56 catalog.",
+      "expires_at": null,
+      "source_url": "https://raw.githubusercontent.com/cheaper-inference/OmniRoute/release/v3.8.56/open-sse/config/freeModelCatalog.data.ts",
+      "signup_url": "https://regolo.ai",
+      "base_url": "https://api.regolo.ai/v1",
+      "risk_tier": "promo",
+      "source": "research:omniroute-uncapped-trials",
+      "privacy_tier": "conditional",
+      "data_policy": "unknown",
+      "models": [
+        {
+          "model_id": "gpt-oss-120b",
+          "display_name": "GPT OSS 120B",
+          "context_window": null
+        }
+      ],
+      "standing": "unverified",
+      "provider_slug": "regolo"
+    },
+    {
+      "slug": "requesty",
+      "name": "requesty",
+      "summary": "Requesty Free Models",
+      "free_notes": "Status change: free lineup shrank from 13 models (2026-12-01) to 4 (live catalog checked 2026-12-17): google/gemma-4-31b-it, nvidia/nemotron-3-ultra-550b-a55b, nvidia/nemotron-3.5-lightning-30b-a3b, nvidia/nemotron-3-nano-omni-30b-a3b-reasoning. Free 'for now' - pricing may change with changelog notice. Recurring per-organization request caps shared across free models: 200 req/day + 20 req/min (new orgs), 1,000 req/day + 60 req/min (paying orgs); daily reset; zero balance and no payment method n",
+      "expires_at": null,
+      "source_url": "https://docs.requesty.ai/features/free-models",
+      "signup_url": "https://app.requesty.ai",
+      "base_url": "https://router.requesty.ai/v1",
+      "risk_tier": "promo",
+      "source": "research:change-watch",
+      "privacy_tier": "conditional",
+      "data_policy": "unknown",
+      "models": [
+        {
+          "model_id": "google/gemma-4-31b-it",
+          "display_name": "Gemma 4 31B IT",
+          "context_window": 262144
+        },
+        {
+          "model_id": "nvidia/nemotron-3-ultra-550b-a55b",
+          "display_name": "Nemotron 3 Ultra 550B",
+          "context_window": 1048576
+        },
+        {
+          "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "display_name": "Nemotron 3.5 Lightning 30B",
+          "context_window": 1048576
+        },
+        {
+          "model_id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+          "display_name": "Nemotron 3 Nano Omni 30B Reasoning",
+          "context_window": 131072
+        }
+      ],
+      "standing": "unverified",
+      "provider_slug": "requesty"
+    },
+    {
+      "slug": "scaleway",
+      "name": "scaleway",
+      "summary": "Scaleway Generative APIs",
+      "free_notes": "One-time trial credit: new Scaleway Generative APIs customers get 1,000,000 free tokens per organization (shared across projects); billing starts from the 1,000,001st token. Gates: payment method/credit card required; KYC needed for official rate limits; usage above the allowance is billed. ToS generally permissive (catalog: ok).",
+      "expires_at": null,
+      "source_url": "https://www.scaleway.com/en/generative-apis-signup/",
+      "signup_url": "https://account.scaleway.com/register?service=console",
+      "base_url": "https://api.scaleway.ai/v1",
+      "risk_tier": "promo",
+      "source": "research:omniroute-uncapped-trials",
+      "privacy_tier": "conditional",
+      "data_policy": "unknown",
+      "models": [
+        {
+          "model_id": "qwen3-235b-a22b-instruct-2507",
+          "display_name": "Qwen3 235B A22B",
+          "context_window": null
+        },
+        {
+          "model_id": "mistral-small-3.2-24b-instruct-2506",
+          "display_name": "Mistral Small 3.2",
+          "context_window": null
+        },
+        {
+          "model_id": "gpt-oss-120b",
+          "display_name": "GPT-OSS 120B",
+          "context_window": null
+        }
+      ],
+      "standing": "unverified",
+      "provider_slug": "scaleway"
+    },
+    {
+      "slug": "sensenova-cn",
+      "name": "sensenova-cn",
+      "summary": "SenseTime SenseNova Token Plan (China)",
+      "free_notes": "Public-beta free tier: Token Plan Free is CNY 0/month during public beta; page lists SenseNova 6.8 Flash Lite and U1 Fast; docs/console also list DeepSeek V4.1 Flash, GLM-5.2 and Kimi K3 under the same key. Rolling credit pools: general 120k/5h and 1.2M/week; Flash-Lite 60k/5h and 600k/week. Phone signup (real-name reported); up to 20 keys; no card reported. No end date; beta rules may change.",
+      "expires_at": null,
+      "source_url": "https://platform.sensenova.cn/token-plan",
+      "signup_url": "https://platform.sensenova.cn/",
+      "base_url": "https://token.sensenova.cn/v1",
+      "risk_tier": "promo",
+      "source": "research:china-hubs",
+      "privacy_tier": "conditional",
+      "data_policy": "unknown",
+      "models": [
+        {
+          "model_id": "sensenova-6.8-flash-lite",
+          "display_name": "SenseNova 6.8 Flash Lite",
+          "context_window": 262144
+        },
+        {
+          "model_id": "deepseek-flash",
+          "display_name": "DeepSeek V4.1 Flash",
+          "context_window": 1048576
+        },
+        {
+          "model_id": "glm-5.2",
+          "display_name": "GLM-5.2",
+          "context_window": 1000000
+        },
+        {
+          "model_id": "kimi-k3",
+          "display_name": "Kimi K3",
+          "context_window": 1048576
+        }
+      ],
+      "standing": "unverified",
+      "provider_slug": "sensenova"
+    },
+    {
+      "slug": "taiwan-ai-rap",
+      "name": "taiwan-ai-rap",
+      "summary": "TAIWAN AI RAP (NCHC / NIAR)",
+      "free_notes": "Taiwan NCHC/NIAR HPC platform. Pilot program is free ('Now in Pilot Operation - Free User Enrollment Open!') for IT service providers, startups, SMEs and academic institutions; requires applying via the pilot form/iService with quota approval. Provides API access to multiple open models (TAIDE, Llama, Phi) with portal-issued API keys. Public base URL and OpenAI compatibility are not documented publicly, so base_url is empty and auth header is unverified.",
+      "expires_at": null,
+      "source_url": "https://www.nchc.org.tw/Page?itemid=112&mid=203",
+      "signup_url": "https://rap.genai.nchc.org.tw/poc",
+      "base_url": null,
+      "risk_tier": "promo",
+      "source": "research:asia-pacific",
+      "privacy_tier": "conditional",
+      "data_policy": "unknown",
+      "models": [
+        {
+          "model_id": "gemma-4-31B-it",
+          "display_name": "gemma-4-31B-it",
+          "context_window": null
+        },
+        {
+          "model_id": "Llama-3.3-70B-Instruct",
+          "display_name": "Llama-3.3-70B-Instruct",
+          "context_window": null
+        },
+        {
+          "model_id": "Inkling-Small",
+          "display_name": "Inkling-Small",
+          "context_window": null
+        }
+      ]
+    },
+    {
+      "slug": "zenmux",
+      "name": "zenmux",
+      "summary": "ZenMux (NexaMind Singapore)",
+      "free_notes": "Singapore-based gateway (NexaMind Singapore Pte. Ltd.). Free API usage is via $0-priced 'Free' model routes (z-ai/glm-4.7-flash-free, z-ai/glm-4.6v-flash-free) marked Free + Rate Limit; an API key is required, created under Pay As You Go (or a paid Builder Plan). The $0 Builder 'Free' plan itself is Studio Chat only and has no API access. Free-route quota is not published and routes can change.",
+      "expires_at": null,
+      "source_url": "https://zenmux.ai/z-ai/glm-4.7-flash-free",
+      "signup_url": "https://zenmux.ai/login",
+      "base_url": "https://zenmux.ai/api/v1",
+      "risk_tier": "promo",
+      "source": "research:asia-pacific",
+      "privacy_tier": "conditional",
+      "data_policy": "unknown",
+      "models": [
+        {
+          "model_id": "z-ai/glm-4.7-flash-free",
+          "display_name": "GLM 4.7 Flash (Free)",
+          "context_window": 200000
+        },
+        {
+          "model_id": "z-ai/glm-4.6v-flash-free",
+          "display_name": "GLM 4.6V Flash (Free)",
+          "context_window": null
+        }
+      ],
+      "standing": "unverified",
+      "provider_slug": "zenmux"
+    }
+  ]
+}
