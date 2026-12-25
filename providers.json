@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T11:42:43+00:00",
+  "generated_at": "2026-12-25T12:08:21+00:00",
   "counts": {
     "working": 6,
     "failing": 2,
@@ -6254,7 +6254,7 @@
         "freeinference"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T11:38:03+00:00",
+      "updated_at": "2026-12-25T12:03:41+00:00",
       "health": {
         "success_count": 7,
         "failure_count": 1,
@@ -15069,14 +15069,14 @@
         "freellm"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T11:42:27+00:00",
+      "updated_at": "2026-12-25T12:03:27+00:00",
       "health": {
         "success_count": 4,
-        "failure_count": 32,
-        "last_checked_at": "2026-12-25T11:42:27+00:00",
+        "failure_count": 31,
+        "last_checked_at": "2026-12-25T12:03:27+00:00",
         "last_ok_at": "2026-12-23T14:13:56+00:00",
         "checks_14d_ok": 4,
-        "checks_14d_fail": 32
+        "checks_14d_fail": 31
       },
       "models": [
         {
@@ -15160,14 +15160,14 @@
         "awesome"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T11:42:28+00:00",
+      "updated_at": "2026-12-25T12:03:29+00:00",
       "health": {
         "success_count": 1,
-        "failure_count": 165,
-        "last_checked_at": "2026-12-25T11:42:28+00:00",
+        "failure_count": 160,
+        "last_checked_at": "2026-12-25T12:03:29+00:00",
         "last_ok_at": "2026-12-23T13:37:34+00:00",
         "checks_14d_ok": 1,
-        "checks_14d_fail": 165
+        "checks_14d_fail": 160
       },
       "models": [
         {
@@ -16980,7 +16980,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T11:38:03+00:00",
+      "updated_at": "2026-12-25T12:03:41+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -17177,7 +17177,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T11:38:03+00:00",
+      "updated_at": "2026-12-25T12:03:41+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -17279,7 +17279,7 @@
       "keyless": false,
       "auth_type": "bearer",
       "standing": "unverified",
-      "free_notes": "free_type: Trial credits | The Starter plan provides 10 Braintrust credits per month, which can be used for built-in inference. Usage beyond this allowance requires enabling on-demand billing. | timeout: Not published | access: api_key",
+      "free_notes": "free_type: Trial credits | The Starter plan provides 10 Braintrust credits per month for built-in inference features. No credit card required. | timeout: Not published | access: api_key",
       "signup_url": "https://www.braintrust.dev/pricing",
       "docs_url": "https://docs.braintrust.dev/plans-and-limits#model-credits",
       "region": null,
@@ -17289,7 +17289,7 @@
         "freeinference"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-23T13:33:59+00:00",
+      "updated_at": "2026-12-25T12:03:41+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -17889,7 +17889,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T11:38:03+00:00",
+      "updated_at": "2026-12-25T12:03:41+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -18536,7 +18536,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T11:38:03+00:00",
+      "updated_at": "2026-12-25T12:03:41+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -18591,8 +18591,8 @@
       "sources": [
         "freellm"
       ],
-      "first_seen": "2026-12-25T11:38:03+00:00",
-      "updated_at": "2026-12-25T11:38:03+00:00",
+      "first_seen": "2026-12-25T12:03:41+00:00",
+      "updated_at": "2026-12-25T12:03:41+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -19157,7 +19157,7 @@
         "awesome"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T11:38:03+00:00",
+      "updated_at": "2026-12-25T12:03:41+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -19301,7 +19301,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T11:38:03+00:00",
+      "updated_at": "2026-12-25T12:03:41+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -19922,7 +19922,7 @@
         "freeinference"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T11:38:03+00:00",
+      "updated_at": "2026-12-25T12:03:41+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -20401,7 +20401,7 @@
         "freellm"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T11:38:03+00:00",
+      "updated_at": "2026-12-25T12:03:41+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -20430,7 +20430,7 @@
         "freellm"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T11:38:03+00:00",
+      "updated_at": "2026-12-25T12:03:41+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -20547,7 +20547,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T11:38:03+00:00",
+      "updated_at": "2026-12-25T12:03:41+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -20575,7 +20575,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T11:38:03+00:00",
+      "updated_at": "2026-12-25T12:03:41+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -21327,7 +21327,7 @@
       "keyless": false,
       "auth_type": "bearer",
       "standing": "unverified",
-      "free_notes": "free_type: Promo free (limited time) | OpenCode Zen maintains a zero-cost promotional tier covering experimental open models across multiple modalities. | timeout: Not published | access: api_key",
+      "free_notes": "free_type: Promo free (limited time) | OpenCode Zen maintains a zero-cost promotional tier covering experimental open models across multiple modalities. | timeout: Not published | card required | access: api_key",
       "signup_url": "https://opencode.ai/v2/docs/console/models/",
       "docs_url": "https://opencode.ai/v2/docs/console/models/",
       "region": null,
@@ -21337,7 +21337,7 @@
         "freeinference"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T11:38:03+00:00",
+      "updated_at": "2026-12-24T14:15:30+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -21792,7 +21792,7 @@
         "freellm"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T11:38:03+00:00",
+      "updated_at": "2026-12-25T12:03:41+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -21849,7 +21849,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T11:38:03+00:00",
+      "updated_at": "2026-12-25T12:03:41+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -21961,7 +21961,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T11:38:03+00:00",
+      "updated_at": "2026-12-25T12:03:41+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -22065,7 +22065,7 @@
       "keyless": false,
       "auth_type": "bearer",
       "standing": "unverified",
-      "free_notes": "free_type: Rate-limited free | Starter plan is deprecated for new signups as of November 2026. Existing Starter builders keep a limited Free Mode allowance. | timeout: Not published | access: bundled",
+      "free_notes": "free_type: Rate-limited free | Starter plan is deprecated for new signups as of November 2026. Existing Starter builders keep a limited Free Mode allowance. | timeout: Not published | card required | access: bundled",
       "signup_url": "https://docs.replit.com/help/pricing-and-plans",
       "docs_url": "https://docs.replit.com/help/pricing-and-plans",
       "region": null,
@@ -22075,7 +22075,7 @@
         "freeinference"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T11:38:03+00:00",
+      "updated_at": "2026-12-23T13:33:59+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -22648,7 +22648,7 @@
         "modelsdev"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T11:38:03+00:00",
+      "updated_at": "2026-12-25T12:03:41+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -22760,7 +22760,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T11:38:03+00:00",
+      "updated_at": "2026-12-25T12:03:41+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -22845,7 +22845,7 @@
         "freeinference"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T11:38:03+00:00",
+      "updated_at": "2026-12-25T12:03:41+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -23211,7 +23211,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T11:38:03+00:00",
+      "updated_at": "2026-12-25T12:03:41+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -23239,7 +23239,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T11:38:03+00:00",
+      "updated_at": "2026-12-25T12:03:41+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -23286,7 +23286,7 @@
       "keyless": false,
       "auth_type": "bearer",
       "standing": "unverified",
-      "free_notes": "free_type: Rate-limited free (Free Trial) | New users receive a one-time $5 credit grant, and the Free plan includes a daily limit of 7 messages. | timeout: Not published | access: bundled",
+      "free_notes": "free_type: Rate-limited free (Free Trial) | New users who sign up under the one-time Free credit offer receive $5 once per user, and the Free plan includes a daily message limit of 7 messages. | timeout: Not published | access: bundled",
       "signup_url": "https://v0.app/docs/pricing",
       "docs_url": "https://v0.app/docs/pricing",
       "region": null,
@@ -23296,7 +23296,7 @@
         "freeinference"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-23T13:33:59+00:00",
+      "updated_at": "2026-12-25T12:03:41+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -23383,7 +23383,7 @@
         "freellm"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T11:38:03+00:00",
+      "updated_at": "2026-12-25T12:03:41+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -23720,7 +23720,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T11:38:03+00:00",
+      "updated_at": "2026-12-25T12:03:41+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
