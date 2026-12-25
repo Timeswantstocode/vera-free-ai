@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T12:08:21+00:00",
+  "generated_at": "2026-12-25T12:33:09+00:00",
   "counts": {
     "working": 6,
     "failing": 2,
@@ -6254,7 +6254,7 @@
         "freeinference"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T12:03:41+00:00",
+      "updated_at": "2026-12-25T12:28:28+00:00",
       "health": {
         "success_count": 7,
         "failure_count": 1,
@@ -15069,11 +15069,11 @@
         "freellm"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T12:03:27+00:00",
+      "updated_at": "2026-12-25T12:28:15+00:00",
       "health": {
         "success_count": 4,
         "failure_count": 31,
-        "last_checked_at": "2026-12-25T12:03:27+00:00",
+        "last_checked_at": "2026-12-25T12:28:15+00:00",
         "last_ok_at": "2026-12-23T14:13:56+00:00",
         "checks_14d_ok": 4,
         "checks_14d_fail": 31
@@ -15160,11 +15160,11 @@
         "awesome"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T12:03:29+00:00",
+      "updated_at": "2026-12-25T12:28:17+00:00",
       "health": {
         "success_count": 1,
         "failure_count": 160,
-        "last_checked_at": "2026-12-25T12:03:29+00:00",
+        "last_checked_at": "2026-12-25T12:28:17+00:00",
         "last_ok_at": "2026-12-23T13:37:34+00:00",
         "checks_14d_ok": 1,
         "checks_14d_fail": 160
@@ -16980,7 +16980,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T12:03:41+00:00",
+      "updated_at": "2026-12-25T12:28:28+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -17177,7 +17177,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T12:03:41+00:00",
+      "updated_at": "2026-12-25T12:28:28+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -17289,7 +17289,7 @@
         "freeinference"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T12:03:41+00:00",
+      "updated_at": "2026-12-25T12:28:28+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -17889,7 +17889,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T12:03:41+00:00",
+      "updated_at": "2026-12-25T12:28:28+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -18536,7 +18536,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T12:03:41+00:00",
+      "updated_at": "2026-12-25T12:28:28+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -18591,8 +18591,8 @@
       "sources": [
         "freellm"
       ],
-      "first_seen": "2026-12-25T12:03:41+00:00",
-      "updated_at": "2026-12-25T12:03:41+00:00",
+      "first_seen": "2026-12-25T12:28:28+00:00",
+      "updated_at": "2026-12-25T12:28:28+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -19157,7 +19157,7 @@
         "awesome"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T12:03:41+00:00",
+      "updated_at": "2026-12-25T12:28:28+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -19301,7 +19301,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T12:03:41+00:00",
+      "updated_at": "2026-12-25T12:28:28+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -19922,7 +19922,7 @@
         "freeinference"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T12:03:41+00:00",
+      "updated_at": "2026-12-25T12:28:28+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -20401,7 +20401,7 @@
         "freellm"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T12:03:41+00:00",
+      "updated_at": "2026-12-25T12:28:28+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -20430,7 +20430,7 @@
         "freellm"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T12:03:41+00:00",
+      "updated_at": "2026-12-25T12:28:28+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -20547,7 +20547,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T12:03:41+00:00",
+      "updated_at": "2026-12-25T12:28:28+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -20575,7 +20575,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T12:03:41+00:00",
+      "updated_at": "2026-12-25T12:28:28+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -21792,7 +21792,7 @@
         "freellm"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T12:03:41+00:00",
+      "updated_at": "2026-12-25T12:28:28+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -21849,7 +21849,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T12:03:41+00:00",
+      "updated_at": "2026-12-25T12:28:28+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -21961,7 +21961,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T12:03:41+00:00",
+      "updated_at": "2026-12-25T12:28:28+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -22648,7 +22648,7 @@
         "modelsdev"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T12:03:41+00:00",
+      "updated_at": "2026-12-25T12:28:28+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -22760,7 +22760,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T12:03:41+00:00",
+      "updated_at": "2026-12-25T12:28:28+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -22845,7 +22845,7 @@
         "freeinference"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T12:03:41+00:00",
+      "updated_at": "2026-12-25T12:28:28+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -23211,7 +23211,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T12:03:41+00:00",
+      "updated_at": "2026-12-25T12:28:28+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -23239,7 +23239,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T12:03:41+00:00",
+      "updated_at": "2026-12-25T12:28:28+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -23296,7 +23296,7 @@
         "freeinference"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T12:03:41+00:00",
+      "updated_at": "2026-12-25T12:28:28+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -23383,7 +23383,7 @@
         "freellm"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T12:03:41+00:00",
+      "updated_at": "2026-12-25T12:28:28+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -23569,17 +23569,18 @@
       "keyless": false,
       "auth_type": "bearer",
       "standing": "unverified",
-      "free_notes": "free_tier: trial_credits | rate_limit: Anonymous: 10/min, 30/hr per IP; with free key: 240/min, 10,000/hr | daily_limit: Anonymous: 100 requests/day per IP | credits: 100 free credits on sign-up (~$1, at $0.01/credit) (One-time, then pay-as-you-go) | signup: no | type: api",
+      "free_notes": "free_type: trial-credit | $10 one-time signup balance for the Models API (vision-language models, OCR, embeddings and transcription) | rate_limits: Models API: 240 requests/min and 10,000/hour per authenticated user. Starter pricing lists up to 10 requests/min. Anonymous: 10/min, 30/hour, 100/day and $2/day per client IP. | expires: None | anonymous access documented in source | category: trial | free_tier: trial_credits | rate_limit: Anonymous: 10/min, 30/hr per IP; with free key: 240/min, 10,000/hr | daily_limit: Anonymous: 100 requests/day per IP | credits: 100 free credits on sign-up (~$1,",
       "signup_url": "https://free-llm.com/provider/vlm-run",
       "docs_url": "https://docs.vlm.run/gateway/rate-limits",
       "region": null,
       "privacy_tier": "conditional",
-      "data_policy": "unknown",
+      "data_policy": "no_train",
       "sources": [
+        "freellmhub",
         "freellm"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-23T13:33:59+00:00",
+      "updated_at": "2026-12-25T12:28:28+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
@@ -23588,7 +23589,7 @@
         "checks_14d_ok": 0,
         "checks_14d_fail": 0
       },
-      "model_count": 4
+      "model_count": 5
     },
     {
       "slug": "voicegain",
@@ -23720,7 +23721,7 @@
         "freellmhub"
       ],
       "first_seen": "2026-12-23T13:33:59+00:00",
-      "updated_at": "2026-12-25T12:03:41+00:00",
+      "updated_at": "2026-12-25T12:28:28+00:00",
       "health": {
         "success_count": 0,
         "failure_count": 0,
